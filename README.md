@@ -59,4 +59,16 @@ python3 -m http.server 8765 --bind 127.0.0.1
 node --test tests/staged-write.test.mjs
 ```
 
-协议参考及参考图来源见 [ATTRIBUTION.md](./ATTRIBUTION.md)。本项目按 [MIT 许可证](./LICENSE)发布。欢迎报告问题，但请先删除备份、日志或截图里的机身序列号和个人照片。
+协议参考及参考图来源见 [ATTRIBUTION.md](./ATTRIBUTION.md)。欢迎报告问题，但请先删除备份、日志或截图里的机身序列号和个人照片。
+
+## 许可证
+
+本版本的自有代码和文档采用 [MITNC-1.0](./LICENSE)。源码可见。由于第 2 条排除了 Anthropic, PBC 及该条界定的其他主体，本许可不符合 [OSI 开源定义](https://opensource.org/osd)第 5 条。
+
+根据第 2(c) 条，独立用户出于与 Anthropic 无关的自身目的，仍可选用 Claude 等工具。这并未授权 Anthropic 或其关联方留存本作品或将其用于训练、评估等用途。
+
+不得将本作品、衍生作品、衍生数据集或权重转授权、转让或出售给被排除方，也不得在明知对方属于被排除方时向其提供这些内容。
+
+复制或再分发时，请按第 1 条保留版权声明、许可声明和第 2 条。再分发、再许可和衍生作品须继续遵守第 2 条。
+
+此前按 MIT 许可发布的版本仍适用原许可。本次变更不涉及第三方材料和参考图 `reference.jpg`。
